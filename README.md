@@ -1,12 +1,76 @@
-# React + Vite
+Employee Management System (EMS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A role-based Employee Management System built using React and Tailwind CSS, with authentication handled via LocalStorage. The system provides separate dashboards for Admin and Employee, enabling efficient task management and streamlined communication.
 
-Currently, two official plugins are available:
+🚀 Features
+🔑 Authentication
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Secure login system using LocalStorage.
 
-## Expanding the ESLint configuration
+Different sessions for Admin and Employee.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👨‍💼 Admin Dashboard
+
+Create and assign tasks to employees.
+
+Categorize tasks with deadlines.
+
+View employee activity and task progress.
+
+👨‍🔧 Employee Dashboard
+
+View assigned tasks.
+
+Update task status in real time.
+
+Organized dashboard for easy workflow management.
+
+🛠️ Tech Stack
+
+React.js – Frontend framework
+
+Tailwind CSS – Styling
+
+LocalStorage – Session & data handling
+
+📂 Project Structure
+EMS/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   └── App.jsx
+│── public/
+│── package.json
+
+⚡ Getting Started
+
+Clone the repository
+
+git clone https://github.com/your-username/ems.git
+cd ems
+
+
+Install dependencies
+
+npm install
+
+
+Start the development server
+
+npm start
+
+
+Open in browser
+
+http://localhost:3000
+
+🌱 Future Improvements
+
+Integrate backend with Node.js & MongoDB.
+
+Add JWT authentication for better security.
+
+Implement real-time updates using WebSockets.
+
+Create analytics dashboard for Admin.
